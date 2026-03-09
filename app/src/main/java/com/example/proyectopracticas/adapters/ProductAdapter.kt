@@ -27,7 +27,7 @@ class ProductAdapter(
     }
 
     override fun onBindViewHolder(holder: UserViewHolder, position: Int) {
-        productList = productList.filter { it.enabledProduct }
+        productList = productList.filter { it.disabledProduct }
         val product = productList[position]
         holder.txtNombre.text = product.name
 
