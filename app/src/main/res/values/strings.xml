@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Proyecto Practicas</string>
+    <string name="logo_desc">Logo Elorrieta</string>
+    <string name="add_product">Añadir producto</string>
+    <string name="product_management">Manejar almacen</string>
+    <string name="options">Opciones</string>
+</resources>
